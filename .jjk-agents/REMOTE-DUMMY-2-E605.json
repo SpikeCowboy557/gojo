@@ -1,1 +1,1 @@
-{"v":2,"agent_id":"REMOTE-DUMMY-2-E605","hostname":"REMOTE-DUMMY-2","stage":"approved","sleep_secs":2,"last_seen_unix":1796127544,"command":"dir","pending":"pending","output":""}
+{"v":2,"agent_id":"REMOTE-DUMMY-2-E605","hostname":"REMOTE-DUMMY-2","stage":"approved","sleep_secs":2,"last_seen_unix":1796127555,"command":"dir","pending":"read","output":""}
