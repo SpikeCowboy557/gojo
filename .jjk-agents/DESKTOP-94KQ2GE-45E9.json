@@ -1,1 +1,1 @@
-{"v":2,"agent_id":"DESKTOP-94KQ2GE-45E9","hostname":"DESKTOP-94KQ2GE","stage":"approved","sleep_secs":2,"last_seen_unix":1796190794,"command":"whoami","pending":"done","output":"desktop-94kq2ge\\user","approval_unix":0,"sleep_until_unix":0}
+{"v":2,"agent_id":"DESKTOP-94KQ2GE-45E9","hostname":"DESKTOP-94KQ2GE","stage":"approved","sleep_secs":2,"last_seen_unix":1796190794,"command":"dir","pending":"pending","output":"","approval_unix":0,"sleep_until_unix":0}
