@@ -1,1 +1,1 @@
-{"v":2,"agent_id":"KT567-9BC5","hostname":"KT567","stage":"approved","sleep_secs":2,"last_seen_unix":1796193213,"command":"whoami","pending":"done","output":"kt567\\admin","approval_unix":0,"sleep_until_unix":0}
+{"v":2,"agent_id":"KT567-9BC5","hostname":"KT567","stage":"approved","sleep_secs":2,"last_seen_unix":1796193217,"command":"whoami","pending":"done","output":"kt567\\admin","approval_unix":0,"sleep_until_unix":0}
