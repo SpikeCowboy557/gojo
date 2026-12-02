@@ -1,1 +1,1 @@
-{"v":2,"agent_id":"DESKTOP-0DFD6CI-3A39","hostname":"DESKTOP-0DFD6CI","stage":"approved","sleep_secs":2,"last_seen_unix":1796192487,"command":"whoami","pending":"done","output":"desktop-0dfd6ci\\user","approval_unix":0,"sleep_until_unix":0}
+{"v":2,"agent_id":"DESKTOP-0DFD6CI-3A39","hostname":"DESKTOP-0DFD6CI","stage":"approved","sleep_secs":2,"last_seen_unix":1796192493,"command":"whoami","pending":"done","output":"desktop-0dfd6ci\\user","approval_unix":0,"sleep_until_unix":0}
